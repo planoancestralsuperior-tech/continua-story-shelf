@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep shared CONTINUA. navigation and footer around the root Outlet so every public page has one consistent shell.
+- Keep the demonstration story catalog in src/lib/stories.ts and reuse StoryCard for the home shelf and library so titles and artwork stay consistent.
+- Use the uploaded reference's extracted original artwork through asset JSON pointers; visual tokens and page styles belong to src/styles.css.
+- Keep library search and genre selection in route search parameters so filters survive navigation and shareable URLs.
+- Label demonstration content and unavailable account/payment actions explicitly; never represent static preview data as real user balances or activity.
